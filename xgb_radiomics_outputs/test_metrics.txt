@@ -1,0 +1,3 @@
+Test MAE: 8.709758
+Test RMSE: 11.752840
+Test R2: 0.457182
